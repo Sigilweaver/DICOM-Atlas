@@ -16,6 +16,8 @@ with additional entries contributed by [pydicom](https://github.com/pydicom/pydi
 and [GDCM](https://gdcm.sourceforge.net). Queryable from Rust, C, or Python
 in O(log n) with no runtime dependencies.
 
+If DICOM-Atlas is useful to you, starring the repo helps other people find it.
+
 Current shipped size: **19,688 tags** (14,559 private + 5,129 public) in a
 **3.9 MB** `tags.dmap` file.
 
